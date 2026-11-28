@@ -150,7 +150,7 @@
   ],
   "bonus": 19,
   "multiplier": null,
-  "jackpot": null
+  "jackpot": "673 Million"
  },
  "scores": {
   "claude-opus": {
@@ -197,7 +197,7 @@
    "white_matches": 0,
    "bonus_match": true,
    "prize": 10,
-   "prize_source": "table",
+   "prize_source": "official",
    "jackpot": false,
    "cost": 5
   },
