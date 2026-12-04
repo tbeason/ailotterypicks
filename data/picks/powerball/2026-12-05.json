@@ -1,0 +1,143 @@
+{
+ "game": "powerball",
+ "date": "2026-12-05",
+ "prompt_version": 3,
+ "prompt": {
+  "system": "Fun public experiment: AI models pick lottery numbers before real drawings; picks are scored on a leaderboard. Use any strategy. Reply with JSON only.",
+  "user": "Powerball, drawing 2026-12-05.\nPick 5 distinct numbers 1-69 and 1 Powerball 1-26.\nLast 10 drawings (newest first, Powerball after |):\n2026-12-02 1 28 34 39 44 | 16\n2026-11-30 1 4 32 51 68 | 23\n2026-11-28 1 25 38 44 67 | 2\n2026-11-25 23 43 57 58 68 | 12\n2026-11-23 7 9 27 40 58 | 19\n2026-11-21 5 29 33 36 45 | 22\n2026-11-18 18 31 43 51 62 | 12\n2026-11-16 17 35 48 60 69 | 17\n2026-11-14 9 44 49 51 68 | 4\n2026-11-11 8 42 45 51 57 | 17\nLast 100 drawings: most frequent 44 4 57 3 14 16 17 36; least frequent 11 20 22 7 12 39 62 6; Powerball most frequent 3 14 2 12 13 23 20 5; longest absent 63 10 20 30 52 6 59 14\nJSON: {\"numbers\":[5 ints],\"bonus\":int,\"strategy\":\"<=6 words\",\"rationale\":\"<=30 words\",\"confidence\":0-100}"
+ },
+ "picks": {
+  "claude-opus": {
+   "label": "Claude Opus 5.5",
+   "model": "anthropic/claude-opus-5.5",
+   "picked_at": "2026-12-04T04:26:10+00:00",
+   "numbers": [
+    11,
+    33,
+    47,
+    59,
+    64
+   ],
+   "bonus": 9,
+   "strategy": "Random picks, avoid popular patterns",
+   "rationale": "Every drawing is independent, so past frequency predicts nothing. Picking mostly numbers above 31 only reduces the chance of splitting a jackpot with birthday-based picks.",
+   "confidence": 1,
+   "attempts": 1,
+   "served_model": "anthropic/claude-opus-5.5",
+   "cost_usd": 0.005472,
+   "raw_reply": "{\"numbers\":[11,33,47,59,64],\"bonus\":9,\"strategy\":\"Random picks, avoid popular patterns\",\"rationale\":\"Every drawing is independent, so past frequency predicts nothing. Picking mostly numbers above 31 only reduces the chance of splitting a jackpot with birthday-based picks.\",\"confidence\":1}"
+  },
+  "gpt": {
+   "label": "GPT-6 Sol",
+   "model": "openai/gpt-6-sol",
+   "picked_at": "2026-12-04T04:26:14+00:00",
+   "numbers": [
+    10,
+    20,
+    30,
+    52,
+    63
+   ],
+   "bonus": 14,
+   "strategy": "Longest-absent numbers",
+   "rationale": "A playful overdue-number pick; past drawings do not change the odds of future draws.",
+   "confidence": 1,
+   "attempts": 1,
+   "served_model": "openai/gpt-6-sol",
+   "cost_usd": 0.001326,
+   "raw_reply": "{\"numbers\":[10,20,30,52,63],\"bonus\":14,\"strategy\":\"Longest-absent numbers\",\"rationale\":\"A playful overdue-number pick; past drawings do not change the odds of future draws.\",\"confidence\":1}"
+  },
+  "gemini": {
+   "label": "Gemini 3.8 Flash",
+   "model": "google/gemini-3.8-flash",
+   "picked_at": "2026-12-04T04:26:15+00:00",
+   "numbers": [
+    14,
+    20,
+    30,
+    44,
+    57
+   ],
+   "bonus": 3,
+   "strategy": "Hot-frequent and overdue balance",
+   "rationale": "Pairs frequent historical hits 44 and 57 with overdue cold numbers 20 and 30, complemented by high-frequency main 14 and top-tier Powerball 3.",
+   "confidence": 12,
+   "attempts": 1,
+   "served_model": "google/gemini-3.8-flash",
+   "cost_usd": 0.000713,
+   "raw_reply": "```json\n{\"numbers\":[14,20,30,44,57],\"bonus\":3,\"strategy\":\"Hot-frequent and overdue balance\",\"rationale\":\"Pairs frequent historical hits 44 and 57 with overdue cold numbers 20 and 30, complemented by high-frequency main 14 and top-tier Powerball 3.\",\"confidence\":12}\n```"
+  },
+  "grok": {
+   "label": "Grok 4.7",
+   "model": "x-ai/grok-4.7",
+   "picked_at": "2026-12-04T04:26:18+00:00",
+   "numbers": [
+    3,
+    14,
+    16,
+    36,
+    44
+   ],
+   "bonus": 14,
+   "strategy": "Hot frequency bias",
+   "rationale": "Chose frequently drawn white balls and a common Powerball from the last 100 drawings.",
+   "confidence": 6,
+   "attempts": 1,
+   "served_model": "x-ai/grok-4.7",
+   "cost_usd": 0.004234,
+   "raw_reply": "{\"numbers\":[3,14,16,36,44],\"bonus\":14,\"strategy\":\"Hot frequency bias\",\"rationale\":\"Chose frequently drawn white balls and a common Powerball from the last 100 drawings.\",\"confidence\":6}"
+  },
+  "deepseek": {
+   "label": "DeepSeek V4.1 Flash",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "picked_at": "2026-12-04T04:26:24+00:00",
+   "numbers": [
+    3,
+    17,
+    36,
+    44,
+    57
+   ],
+   "bonus": 14,
+   "strategy": "hot numbers plus Powerball trend",
+   "rationale": "Selected frequently drawn main numbers from last 100, with a common Powerball choice.",
+   "confidence": 22,
+   "attempts": 1,
+   "served_model": "deepseek/deepseek-v4.1-flash",
+   "cost_usd": 7.4e-05,
+   "raw_reply": "{\"numbers\":[3,17,36,44,57],\"bonus\":14,\"strategy\":\"hot numbers plus Powerball trend\",\"rationale\":\"Selected frequently drawn main numbers from last 100, with a common Powerball choice.\",\"confidence\":22}"
+  },
+  "random": {
+   "label": "Random quick pick",
+   "model": "baseline",
+   "picked_at": "2026-12-04T04:26:25+00:00",
+   "numbers": [
+    12,
+    14,
+    32,
+    61,
+    64
+   ],
+   "bonus": 15,
+   "strategy": "Uniform random (quick pick)",
+   "rationale": "Every combination is equally likely, so a quick pick is as good as anything.",
+   "confidence": null
+  },
+  "hot": {
+   "label": "Hot-numbers bot",
+   "model": "baseline",
+   "picked_at": "2026-12-04T04:26:25+00:00",
+   "numbers": [
+    3,
+    4,
+    14,
+    44,
+    57
+   ],
+   "bonus": 3,
+   "strategy": "Hottest numbers, last 100 draws",
+   "rationale": "Picks the most frequently drawn numbers. (The gambler's heuristic, done mechanically.)",
+   "confidence": null
+  }
+ }
+}
