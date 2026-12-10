@@ -38945,5 +38945,18 @@
   "bonus": 19,
   "multiplier": 3,
   "source": "data.ny.gov"
+ },
+ {
+  "date": "2026-12-09",
+  "numbers": [
+   11,
+   19,
+   46,
+   47,
+   60
+  ],
+  "bonus": 5,
+  "multiplier": 2,
+  "source": "data.ny.gov"
  }
 ]
