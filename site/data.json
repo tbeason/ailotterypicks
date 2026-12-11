@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:24:57+00:00",
+ "generated_at": "2026-12-11T10:55:38+00:00",
  "leaderboard": [
   {
    "id": "grok",
@@ -619,7 +619,7 @@
     ],
     "bonus": 5,
     "multiplier": 2,
-    "jackpot": null
+    "jackpot": "128 Million"
    },
    "scores": {
     "claude-opus": {
@@ -824,7 +824,7 @@
     ],
     "bonus": 15,
     "multiplier": null,
-    "jackpot": null
+    "jackpot": "781 Million"
    },
    "scores": {
     "claude-opus": {
@@ -1029,7 +1029,7 @@
     ],
     "bonus": 19,
     "multiplier": 3,
-    "jackpot": null
+    "jackpot": "113 Million"
    },
    "scores": {
     "claude-opus": {
