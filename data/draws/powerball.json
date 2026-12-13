@@ -38986,5 +38986,32 @@
    "match_0_bonus": 4
   },
   "verified": true
+ },
+ {
+  "date": "2026-12-12",
+  "numbers": [
+   19,
+   33,
+   51,
+   54,
+   55
+  ],
+  "bonus": 25,
+  "multiplier": 2,
+  "source": "data.ny.gov",
+  "jackpot": "20 Million",
+  "cash_value": "8.6 Million",
+  "jackpot_usd": 20000000,
+  "prizes": {
+   "match_5": 1000000,
+   "match_4_bonus": 50000,
+   "match_4": 100,
+   "match_3_bonus": 100,
+   "match_3": 7,
+   "match_2_bonus": 7,
+   "match_1_bonus": 4,
+   "match_0_bonus": 4
+  },
+  "verified": true
  }
 ]
