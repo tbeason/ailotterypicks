@@ -25757,5 +25757,18 @@
    "match_0_bonus": 10
   },
   "verified": true
+ },
+ {
+  "date": "2026-12-22",
+  "numbers": [
+   13,
+   17,
+   20,
+   32,
+   50
+  ],
+  "bonus": 20,
+  "multiplier": null,
+  "source": "data.ny.gov"
  }
 ]
