@@ -39121,5 +39121,18 @@
    "match_0_bonus": 4
   },
   "verified": true
+ },
+ {
+  "date": "2026-12-23",
+  "numbers": [
+   31,
+   41,
+   46,
+   55,
+   64
+  ],
+  "bonus": 19,
+  "multiplier": 2,
+  "source": "data.ny.gov"
  }
 ]
