@@ -150,7 +150,7 @@
   ],
   "bonus": 20,
   "multiplier": null,
-  "jackpot": null
+  "jackpot": "80 Million"
  },
  "scores": {
   "claude-opus": {
