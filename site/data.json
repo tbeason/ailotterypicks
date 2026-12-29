@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27T19:50:37+00:00",
+ "generated_at": "2026-12-29T17:20:28+00:00",
  "leaderboard": [
   {
    "id": "grok",
    "label": "Grok 4.7",
    "family": "Grok",
    "baseline": false,
-   "tickets": 68,
-   "spent": 217,
+   "tickets": 69,
+   "spent": 219,
    "won": 25,
    "wins": 4,
    "white_matches": 36,
@@ -22,8 +22,8 @@
    },
    "by_game": {
     "powerball": {
-     "tickets": 41,
-     "spent": 82,
+     "tickets": 42,
+     "spent": 84,
      "won": 25,
      "white_matches": 26,
      "bonus_matches": 1,
@@ -44,20 +44,20 @@
      ]
     }
    },
-   "net": -192,
-   "avg_white_matches": 0.5294117647058824,
-   "bonus_rate": 0.014705882352941176
+   "net": -194,
+   "avg_white_matches": 0.5217391304347826,
+   "bonus_rate": 0.014492753623188406
   },
   {
    "id": "random",
    "label": "Random quick pick",
    "family": null,
    "baseline": true,
-   "tickets": 68,
-   "spent": 217,
+   "tickets": 69,
+   "spent": 219,
    "won": 21,
    "wins": 3,
-   "white_matches": 27,
+   "white_matches": 28,
    "bonus_matches": 3,
    "best": {
     "tier": [
@@ -69,10 +69,10 @@
    },
    "by_game": {
     "powerball": {
-     "tickets": 41,
-     "spent": 82,
+     "tickets": 42,
+     "spent": 84,
      "won": 11,
-     "white_matches": 16,
+     "white_matches": 17,
      "bonus_matches": 2,
      "best": [
       2,
@@ -91,17 +91,17 @@
      ]
     }
    },
-   "net": -196,
-   "avg_white_matches": 0.39705882352941174,
-   "bonus_rate": 0.04411764705882353
+   "net": -198,
+   "avg_white_matches": 0.4057971014492754,
+   "bonus_rate": 0.043478260869565216
   },
   {
    "id": "deepseek",
    "label": "DeepSeek V4.1 Flash",
    "family": "DeepSeek",
    "baseline": false,
-   "tickets": 62,
-   "spent": 199,
+   "tickets": 63,
+   "spent": 201,
    "won": 15,
    "wins": 3,
    "white_matches": 18,
@@ -116,8 +116,8 @@
    },
    "by_game": {
     "powerball": {
-     "tickets": 37,
-     "spent": 74,
+     "tickets": 38,
+     "spent": 76,
      "won": 15,
      "white_matches": 15,
      "bonus_matches": 2,
@@ -138,17 +138,17 @@
      ]
     }
    },
-   "net": -184,
-   "avg_white_matches": 0.2903225806451613,
-   "bonus_rate": 0.03225806451612903
+   "net": -186,
+   "avg_white_matches": 0.2857142857142857,
+   "bonus_rate": 0.031746031746031744
   },
   {
    "id": "claude-opus",
    "label": "Claude Opus 5.5",
    "family": "Claude",
    "baseline": false,
-   "tickets": 68,
-   "spent": 217,
+   "tickets": 69,
+   "spent": 219,
    "won": 11,
    "wins": 2,
    "white_matches": 25,
@@ -163,8 +163,8 @@
    },
    "by_game": {
     "powerball": {
-     "tickets": 41,
-     "spent": 82,
+     "tickets": 42,
+     "spent": 84,
      "won": 11,
      "white_matches": 17,
      "bonus_matches": 1,
@@ -185,17 +185,17 @@
      ]
     }
    },
-   "net": -206,
-   "avg_white_matches": 0.36764705882352944,
-   "bonus_rate": 0.014705882352941176
+   "net": -208,
+   "avg_white_matches": 0.36231884057971014,
+   "bonus_rate": 0.014492753623188406
   },
   {
    "id": "gemini",
    "label": "Gemini 3.8 Flash",
    "family": "Gemini",
    "baseline": false,
-   "tickets": 68,
-   "spent": 217,
+   "tickets": 69,
+   "spent": 219,
    "won": 7,
    "wins": 1,
    "white_matches": 28,
@@ -210,8 +210,8 @@
    },
    "by_game": {
     "powerball": {
-     "tickets": 41,
-     "spent": 82,
+     "tickets": 42,
+     "spent": 84,
      "won": 7,
      "white_matches": 16,
      "bonus_matches": 0,
@@ -232,8 +232,8 @@
      ]
     }
    },
-   "net": -210,
-   "avg_white_matches": 0.4117647058823529,
+   "net": -212,
+   "avg_white_matches": 0.4057971014492754,
    "bonus_rate": 0.0
   },
   {
@@ -241,8 +241,8 @@
    "label": "Hot-numbers bot",
    "family": null,
    "baseline": true,
-   "tickets": 68,
-   "spent": 217,
+   "tickets": 69,
+   "spent": 219,
    "won": 4,
    "wins": 1,
    "white_matches": 22,
@@ -257,8 +257,8 @@
    },
    "by_game": {
     "powerball": {
-     "tickets": 41,
-     "spent": 82,
+     "tickets": 42,
+     "spent": 84,
      "won": 4,
      "white_matches": 15,
      "bonus_matches": 1,
@@ -279,17 +279,17 @@
      ]
     }
    },
-   "net": -213,
-   "avg_white_matches": 0.3235294117647059,
-   "bonus_rate": 0.014705882352941176
+   "net": -215,
+   "avg_white_matches": 0.3188405797101449,
+   "bonus_rate": 0.014492753623188406
   },
   {
    "id": "gpt",
    "label": "GPT-6 Sol",
    "family": "GPT",
    "baseline": false,
-   "tickets": 68,
-   "spent": 217,
+   "tickets": 69,
+   "spent": 219,
    "won": 0,
    "wins": 0,
    "white_matches": 25,
@@ -304,8 +304,8 @@
    },
    "by_game": {
     "powerball": {
-     "tickets": 41,
-     "spent": 82,
+     "tickets": 42,
+     "spent": 84,
      "won": 0,
      "white_matches": 14,
      "bonus_matches": 0,
@@ -326,12 +326,149 @@
      ]
     }
    },
-   "net": -217,
-   "avg_white_matches": 0.36764705882352944,
+   "net": -219,
+   "avg_white_matches": 0.36231884057971014,
    "bonus_rate": 0.0
   }
  ],
  "draws": [
+  {
+   "game": "powerball",
+   "date": "2026-12-30",
+   "result": null,
+   "scores": null,
+   "picks": {
+    "claude-opus": {
+     "label": "Claude Opus 5.5",
+     "model": "anthropic/claude-opus-5.5",
+     "picked_at": "2026-12-29T17:20:11+00:00",
+     "numbers": [
+      8,
+      21,
+      34,
+      47,
+      62
+     ],
+     "bonus": 14,
+     "strategy": "Random spread, avoid popular patterns",
+     "rationale": "Drawings are independent, so history doesn't predict. Spread numbers including some above 31 to reduce jackpot-sharing odds from birthday picks.",
+     "confidence": 1,
+     "attempts": 1,
+     "served_model": "anthropic/claude-opus-5.5",
+     "cost_usd": 0.004132
+    },
+    "gpt": {
+     "label": "GPT-6 Sol",
+     "model": "openai/gpt-6-sol",
+     "picked_at": "2026-12-29T17:20:14+00:00",
+     "numbers": [
+      14,
+      20,
+      30,
+      44,
+      63
+     ],
+     "bonus": 12,
+     "strategy": "Mixed frequent and overdue",
+     "rationale": "Balances frequently drawn and long-absent numbers. Past results do not change the odds of any combination.",
+     "confidence": 1,
+     "attempts": 1,
+     "served_model": "openai/gpt-6-sol",
+     "cost_usd": 0.001356
+    },
+    "gemini": {
+     "label": "Gemini 3.8 Flash",
+     "model": "google/gemini-3.8-flash",
+     "picked_at": "2026-12-29T17:20:16+00:00",
+     "numbers": [
+      4,
+      14,
+      20,
+      44,
+      63
+     ],
+     "bonus": 12,
+     "strategy": "Cold overdue and hot balance",
+     "rationale": "Combines top historical performers 4 and 44 with long-absent cold numbers 14, 20, and 63, paired with frequently drawn bonus 12.",
+     "confidence": 12,
+     "attempts": 1,
+     "served_model": "google/gemini-3.8-flash",
+     "cost_usd": 0.000794
+    },
+    "grok": {
+     "label": "Grok 4.7",
+     "model": "x-ai/grok-4.7",
+     "picked_at": "2026-12-29T17:20:19+00:00",
+     "numbers": [
+      20,
+      22,
+      30,
+      59,
+      63
+     ],
+     "bonus": 14,
+     "strategy": "Longest-absent white balls",
+     "rationale": "Selected five longest-absent whites and a frequent Powerball. Draws are independent, so this is entertainment, not prediction.",
+     "confidence": 2,
+     "attempts": 1,
+     "served_model": "x-ai/grok-4.7",
+     "cost_usd": 0.005326
+    },
+    "deepseek": {
+     "label": "DeepSeek V4.1 Flash",
+     "model": "deepseek/deepseek-v4.1-flash",
+     "picked_at": "2026-12-29T17:20:27+00:00",
+     "numbers": [
+      3,
+      14,
+      44,
+      55,
+      63
+     ],
+     "bonus": 25,
+     "strategy": "mix hot,cold,absent",
+     "rationale": "Selected frequent 3/44/55 plus absent 14/63, pairing with frequent Powerball 25 to balance hot and overdue signals.",
+     "confidence": 18,
+     "attempts": 1,
+     "served_model": "deepseek/deepseek-v4.1-flash",
+     "cost_usd": 7.3e-05
+    },
+    "random": {
+     "label": "Random quick pick",
+     "model": "baseline",
+     "picked_at": "2026-12-29T17:20:28+00:00",
+     "numbers": [
+      16,
+      17,
+      18,
+      38,
+      62
+     ],
+     "bonus": 11,
+     "strategy": "Uniform random (quick pick)",
+     "rationale": "Every combination is equally likely, so a quick pick is as good as anything.",
+     "confidence": null
+    },
+    "hot": {
+     "label": "Hot-numbers bot",
+     "model": "baseline",
+     "picked_at": "2026-12-29T17:20:28+00:00",
+     "numbers": [
+      3,
+      4,
+      44,
+      50,
+      55
+     ],
+     "bonus": 3,
+     "strategy": "Hottest numbers, last 100 draws",
+     "rationale": "Picks the most frequently drawn numbers. (The gambler's heuristic, done mechanically.)",
+     "confidence": null
+    }
+   },
+   "game_name": "Powerball",
+   "bonus_name": "Powerball"
+  },
   {
    "game": "megamillions",
    "date": "2026-12-29",
@@ -472,8 +609,76 @@
   {
    "game": "powerball",
    "date": "2026-12-28",
-   "result": null,
-   "scores": null,
+   "result": {
+    "numbers": [
+     12,
+     39,
+     40,
+     43,
+     53
+    ],
+    "bonus": 18,
+    "multiplier": 2,
+    "jackpot": null
+   },
+   "scores": {
+    "claude-opus": {
+     "white_matches": 0,
+     "bonus_match": false,
+     "prize": 0,
+     "prize_source": "none",
+     "jackpot": false,
+     "cost": 2
+    },
+    "gpt": {
+     "white_matches": 0,
+     "bonus_match": false,
+     "prize": 0,
+     "prize_source": "none",
+     "jackpot": false,
+     "cost": 2
+    },
+    "gemini": {
+     "white_matches": 0,
+     "bonus_match": false,
+     "prize": 0,
+     "prize_source": "none",
+     "jackpot": false,
+     "cost": 2
+    },
+    "grok": {
+     "white_matches": 0,
+     "bonus_match": false,
+     "prize": 0,
+     "prize_source": "none",
+     "jackpot": false,
+     "cost": 2
+    },
+    "deepseek": {
+     "white_matches": 0,
+     "bonus_match": false,
+     "prize": 0,
+     "prize_source": "none",
+     "jackpot": false,
+     "cost": 2
+    },
+    "random": {
+     "white_matches": 1,
+     "bonus_match": false,
+     "prize": 0,
+     "prize_source": "none",
+     "jackpot": false,
+     "cost": 2
+    },
+    "hot": {
+     "white_matches": 0,
+     "bonus_match": false,
+     "prize": 0,
+     "prize_source": "none",
+     "jackpot": false,
+     "cost": 2
+    }
+   },
    "picks": {
     "claude-opus": {
      "label": "Claude Opus 5.5",
